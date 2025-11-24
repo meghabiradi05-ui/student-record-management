@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <h1>Student Management</h1>
+  <h2>Add Student</h2>
+  <form id="studentForm" autocomplete="off">
+    <label>Name: <input type="text" id="name" required></label>
+    <label>USN: <input type="text" id="usn" required></label>
+    <label>Class: <input type="text" id="className" required></label>
+    <label>Division: <input type="text" id="division" required></label>
+    <h3>Subjects</h3>
+    <div id="subjects"></div>
+    <button type="button" id="addSubjectButton">Add Subject</button>
+    <button type="submit" id="saveButton">Add Student</button>
+  </form>
+
+  <h2>All Students & Subjects</h2>
+  <table id="studentsTable">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>USN</th>
+        <th>Class</th>
+        <th>Division</th>
+        <th>Subject</th>
+        <th>Classes Attended</th>
+        <th>Classes Held</th>
+        <th>Attendance %</th>
+        <th>1st Internal Marks</th>
+        <th>2nd Internal Marks</th>
+        <th>Lab Marks</th>
+        <th>Average</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Students and Subjects will be listed here -->
+    </tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
